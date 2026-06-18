@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plant Match Maker</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar navbar-expand-lg sticky-top bg-white">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">🌿 Plant Match Maker</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ===== CAROUSEL ===== -->
+    <div id="heroCarousel" class="carousel slide carousel-fade carousel-hero" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active"></button>
+            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1"></button>
+            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2"></button>
+            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="3"></button>
+            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="4"></button>
+        </div>
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="Images/Cover/Hero.png" class="d-block w-100" alt="Find Your Perfect Plant">
+                <div class="carousel-caption">
+                    <span class="hero-eyebrow">Find Your Perfect Green Companion</span>
+                    <h1>Match the Right Plant<br>to Your Life</h1>
+                    <p>Explore curated indoor and outdoor plants chosen for your space, lifestyle, and care level. Every home deserves the right plant.</p>
+                    <div class="hero-buttons">
+                        <a href="products.html" class="btn btn-success btn-lg px-4">Browse Plants</a>
+                        <a href="#matcher" class="btn btn-outline-light btn-lg px-4">Try Plant Matcher</a>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="Images/Cover/Hero2.jpg" class="d-block w-100" alt="Indoor Plants Collection">
+                <div class="carousel-caption">
+                    <span class="hero-eyebrow">Bring Nature Indoors</span>
+                    <h1>Transform Your Space<br>with Greenery</h1>
+                    <p>From low-light corners to sunny windowsills, discover plants that purify your air and brighten your day.</p>
+                    <div class="hero-buttons">
+                        <a href="products.html" class="btn btn-success btn-lg px-4">Shop Indoor Plants</a>
+                        <a href="#matcher" class="btn btn-outline-light btn-lg px-4">Find Your Match</a>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="Images/Cover/Hero3.jpg" class="d-block w-100" alt="Outdoor Garden">
+                <div class="carousel-caption">
+                    <span class="hero-eyebrow">Bloom Your Garden</span>
+                    <h1>Create a Lush<br>Outdoor Paradise</h1>
+                    <p>Explore our collection of outdoor plants, flowering shrubs, and hardy perennials perfect for Bangladeshi climate.</p>
+                    <div class="hero-buttons">
+                        <a href="products.html" class="btn btn-success btn-lg px-4">Browse Outdoor</a>
+                        <a href="#matcher" class="btn btn-outline-light btn-lg px-4">Get Advice</a>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="Images/Cover/Hero4.jpg" class="d-block w-100" alt="Succulents and Cacti">
+                <div class="carousel-caption">
+                    <span class="hero-eyebrow">Minimal Care, Maximum Joy</span>
+                    <h1>Succulents &amp;<br>Easy-Care Plants</h1>
+                    <p>Perfect for busy plant parents — our low-maintenance collection thrives on a little neglect and lots of love.</p>
+                    <div class="hero-buttons">
+                        <a href="products.html" class="btn btn-success btn-lg px-4">Shop Easy Plants</a>
+                        <a href="#matcher" class="btn btn-outline-light btn-lg px-4">Take the Quiz</a>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="Images/Cover/Hero5.jpg" class="d-block w-100" alt="Pet Friendly Plants">
+                <div class="carousel-caption">
+                    <span class="hero-eyebrow">Safe for Your Furry Friends</span>
+                    <h1>Pet-Safe Plants<br>for Happy Homes</h1>
+                    <p>All the green goodness without the worry. Our pet-friendly collection is curated for households with cats and dogs.</p>
+                    <div class="hero-buttons">
+                        <a href="products.html" class="btn btn-success btn-lg px-4">View Pet-Safe</a>
+                        <a href="#matcher" class="btn btn-outline-light btn-lg px-4">Learn More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+    </div>
+
+    <!-- ===== FEATURED FLOWERS ===== -->
+    <section class="section card_section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Featured Plants</h2>
+                <p>Hand-picked favourites loved by our community</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-6">
+                    <div class="card h-100">
+                        <div class="card-img-top">
+                            <img src="Images/Plants/rose.jpg" alt="Rose">
+                            <span class="card-tag">Indoor</span>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Rose</h5>
+                            <p class="card-text">Famous for its striking, multi-petaled blooms and classic fragrance, the rose is a timeless, thorny symbol of romance and beauty.</p>
+                            <div class="card-meta">
+                                <span class="care-level easy">Easy Care</span>
+                                <span class="price">৳ 450</span>
+                            </div>
+                            <a href="products.html" class="btn-card">View Details</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="card h-100">
+                        <div class="card-img-top">
+                            <img src="Images/Plants/orchid.jpg" alt="Orchid">
+                            <span class="card-tag">Air Purifier</span>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Orchid</h5>
+                            <p class="card-text">Renowned for their exotic, intricate blossoms, orchids are elegant tropical plants that add a touch of sophisticated drama to any space.</p>
+                            <div class="card-meta">
+                                <span class="care-level easy">Easy Care</span>
+                                <span class="price">৳ 650</span>
+                            </div>
+                            <a href="products.html" class="btn-card">View Details</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="card h-100">
+                        <div class="card-img-top">
+                            <img src="Images/Plants/mint.jpg" alt="Mint">
+                            <span class="card-tag">Low Maintenance</span>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Mint</h5>
+                            <p class="card-text">A fast-growing, aromatic herb with a refreshing flavor, mint is incredibly versatile in the kitchen and notoriously eager to take over any garden plot.</p>
+                            <div class="card-meta">
+                                <span class="care-level beginner">Beginner</span>
+                                <span class="price">৳ 500</span>
+                            </div>
+                            <a href="products.html" class="btn-card">View Details</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="card h-100">
+                        <div class="card-img-top">
+                            <img src="Images/Plants/peacelily.jpg" alt="Peace Lily">
+                            <span class="card-tag">Trailing</span>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Peace Lily</h5>
+                            <p class="card-text">Featuring glossy dark leaves and serene white blooms, the peace lily is a popular houseplant beloved for its air-purifying skills and dramatic way of drooping when it needs water.</p>
+                            <div class="card-meta">
+                                <span class="care-level beginner">Beginner</span>
+                                <span class="price">৳ 400</span>
+                            </div>
+                            <a href="products.html" class="btn-card">View Details</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="see_more_wrap">
+                <a href="products.html" class="btn-primary">See All Flowers</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== GALLERY ===== -->
+    <section class="section gallery_section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Plant Gallery</h2>
+                <p>A living, breathing showcase of what's in store</p>
+            </div>
+            <div class="gallery_grid">
+                <div class="gallery-item large">
+                    <img src="Images/Plants/rose.jpg" alt="Rose">
+                    <div class="gallery-overlay"><span>Rose</span></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="Images/Plants/orchid.jpg" alt="Orchid">
+                    <div class="gallery-overlay"><span>Orchid</span></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="Images/Plants/mint.jpg" alt="Mint">
+                    <div class="gallery-overlay"><span>Mint</span></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="Images/Plants/peacelily.jpg" alt="Peace Lily">
+                    <div class="gallery-overlay"><span>Peace Lily</span></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="Images/Plants/snake.jpg" alt="Snake Plant">
+                    <div class="gallery-overlay"><span>Snake Plant</span></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="Images/Plants/zz.jpg" alt="ZZ Plant">
+                    <div class="gallery-overlay"><span>ZZ Plant</span></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="Images/Plants/aloevera.jpg" alt="Aloe Vera">
+                    <div class="gallery-overlay"><span>Aloe Vera</span></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="Images/Plants/marigold.jpg" alt="Marigold">
+                    <div class="gallery-overlay"><span>Marigold</span></div>
+                </div>
+            </div>
+            <div class="see_more_wrap">
+                <a href="products.html" class="btn-primary">See All the Plants</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== PLANT MATCHER ===== -->
+    <section class="section matcher_section" id="matcher">
+        <div class="container">
+            <div class="section-header light">
+                <h2>🌱 Plant Match Maker</h2>
+                <p>Tell us about your space and we'll suggest the perfect plant for you</p>
+            </div>
+            <div class="matcher_cards">
+                <div class="matcher_card">
+                    <div class="matcher_icon">☀️</div>
+                    <h3>Bright & Sunny</h3>
+                    <p>Lots of direct or indirect sunlight? Succulents, Cacti, and Fiddle Leaf Figs will love your home.</p>
+                    <a href="products.html?matcher=sunny" class="btn-matcher">Find Sunny Plants</a>
+                </div>
+                <div class="matcher_card">
+                    <div class="matcher_icon">🌥️</div>
+                    <h3>Low Light Spaces</h3>
+                    <p>A north-facing room or shaded corner? Snake Plants, ZZ Plants, and Peace Lilies thrive in the shade.</p>
+                    <a href="products.html?matcher=lowlight" class="btn-matcher">Find Low-Light Plants</a>
+                </div>
+                <div class="matcher_card">
+                    <div class="matcher_icon">💧</div>
+                    <h3>Forgetful Waterer</h3>
+                    <p>Busy schedule? Go for Pothos, Aloe, or Cacti — plants that forgive missed watering days.</p>
+                    <a href="products.html?matcher=easy" class="btn-matcher">Find Easy Plants</a>
+                </div>
+                <div class="matcher_card">
+                    <div class="matcher_icon">🐾</div>
+                    <h3>Pet-Safe Picks</h3>
+                    <p>Furry friends at home? We stock Boston Fern, Spider Plants, and Calathea — all pet-friendly.</p>
+                    <a href="products.html?matcher=petsafe" class="btn-matcher">Find Pet-Safe Plants</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONTACT STRIP ===== -->
+    <section class="contact_strip">
+        <div class="container">
+            <div class="strip_content">
+                <div class="strip_text">
+                    <h3>Need Help Choosing?</h3>
+                    <p>Our plant experts are available 7 days a week, 9 AM – 6 PM</p>
+                </div>
+                <div class="strip_contact">
+                    <a href="tel:+8801777345745" class="strip_phone">📞 +880 1777-345745</a>
+                    <a href="contact.html" class="btn-outline-dark">Send a Message</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+        <div class="footer-top">
+            <div class="footer-col brand">
+                <div class="footer-logo">🌿 Plant Match Maker</div>
+                <p>We connect people with plants that fit their life. Based in Dhaka, shipping all over Bangladesh.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact Us</h4>
+                <ul>
+                    <li>📞 +880 1777-345745</li>
+                    <li>✉️ hello@plantmm.com</li>
+                    <li>📍 Dhaka, Bangladesh</li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Follow Us</h4>
+                <ul>
+                    <li><a href="#">Facebook</a></li>
+                    <li><a href="#">Instagram</a></li>
+                    <li><a href="#">Pinterest</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&#169; 2025 Plant Match Maker. All Rights Reserved. Developed by Bohuvuj</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>

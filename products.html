@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products – Plant Match Maker</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar navbar-expand-lg sticky-top bg-white">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">🌿 Plant Match Maker</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="products.html">Products</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ===== BANNER ===== -->
+    <section class="page-banner products-banner">
+        <div class="banner-overlay"></div>
+        <div class="banner-content">
+            <span class="banner-eyebrow">Our Collection</span>
+            <h1>All Plants</h1>
+            <p>Discover indoor favourites, outdoor statement pieces, and everything in between</p>
+        </div>
+    </section>
+
+    <!-- ===== FILTER BAR ===== -->
+    <section class="filter_section">
+        <div class="container">
+            <div class="filter_bar">
+                <button class="filter-btn active" data-filter="all">All Plants</button>
+                <button class="filter-btn" data-filter="indoor">Indoor</button>
+                <button class="filter-btn" data-filter="outdoor">Outdoor</button>
+                <button class="filter-btn" data-filter="succulent">Succulents</button>
+                <button class="filter-btn" data-filter="pet-safe">Pet Safe</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ALL PRODUCTS ===== -->
+    <section class="section card_section">
+        <div class="container">
+            <div class="all_cards products_grid">
+
+                <div class="card" data-category="indoor sunny easy">
+                    <div class="card-img-top">
+                        <img src="Images/Plants/rose.jpg" alt="Rose">
+                        <span class="card-tag">Indoor</span>
+                    </div>
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Rose</h5>
+                        <p class="card-text">Famous for its striking, multi-petaled blooms and classic fragrance, the rose is a timeless, thorny symbol of romance and beauty.</p>
+                        <div class="card-meta">
+                            <span class="care-level easy">Easy Care</span>
+                            <span class="price">৳ 450</span>
+                        </div>
+                        <a href="#" class="btn-card">Add to Cart</a>
+                    </div>
+                </div>
+
+                <div class="card" data-category="indoor pet-safe lowlight easy petsafe">
+                    <div class="card-img-top">
+                        <img src="Images/Plants/orchid.jpg" alt="Orchid">
+                        <span class="card-tag">Air Purifier</span>
+                    </div>
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Orchid</h5>
+                        <p class="card-text">Renowned for their exotic, intricate blossoms, orchids are elegant tropical plants that add a touch of sophisticated drama to any space.</p>
+                        <div class="card-meta">
+                            <span class="care-level easy">Easy Care</span>
+                            <span class="price">৳ 650</span>
+                        </div>
+                        <a href="#" class="btn-card">Add to Cart</a>
+                    </div>
+                </div>
+
+                <div class="card" data-category="indoor sunny beginner">
+                    <div class="card-img-top">
+                        <img src="Images/Plants/mint.jpg" alt="Mint">
+                        <span class="card-tag">Low Light</span>
+                    </div>
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Mint</h5>
+                        <p class="card-text">A fast-growing, aromatic herb with a refreshing flavor, mint is incredibly versatile in the kitchen and notoriously eager to take over any garden plot.</p>
+                        <div class="card-meta">
+                            <span class="care-level beginner">Beginner</span>
+                            <span class="price">৳ 500</span>
+                        </div>
+                        <a href="#" class="btn-card">Add to Cart</a>
+                    </div>
+                </div>
+
+                <div class="card" data-category="indoor pet-safe lowlight beginner petsafe">
+                    <div class="card-img-top">
+                        <img src="Images/Plants/peacelily.jpg" alt="Peace Lily">
+                        <span class="card-tag">Trailing</span>
+                    </div>
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Peace Lily</h5>
+                        <p class="card-text">Featuring glossy dark leaves and serene white blooms, the peace lily is a popular houseplant beloved for its air-purifying skills and dramatic way of drooping when it needs water.</p>
+                        <div class="card-meta">
+                            <span class="care-level beginner">Beginner</span>
+                            <span class="price">৳ 400</span>
+                        </div>
+                        <a href="#" class="btn-card">Add to Cart</a>
+                    </div>
+                </div>
+
+                <div class="card" data-category="succulent lowlight easy">
+                    <div class="card-img-top">
+                        <img src="Images/Plants/snake.jpg" alt="Snake Plant">
+                        <span class="card-tag">Succulent</span>
+                    </div>
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Snake Plant</h5>
+                        <p class="card-text">Virtually indestructible, the snake plant stands tall with its stiff, sword-like variegated leaves and thrives on healthy neglect.</p>
+                        <div class="card-meta">
+                            <span class="care-level easy">Easy Care</span>
+                            <span class="price">৳ 350</span>
+                        </div>
+                        <a href="#" class="btn-card">Add to Cart</a>
+                    </div>
+                </div>
+
+                <div class="card" data-category="indoor lowlight moderate">
+                    <div class="card-img-top">
+                        <img src="Images/Plants/zz.jpg" alt="ZZ Plant">
+                        <span class="card-tag">Statement</span>
+                    </div>
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">ZZ Plant</h5>
+                        <p class="card-text">With its shiny, wax-like foliage and exceptional tolerance for low light, the ZZ plant is the ultimate hassle-free choice for brown-thumb gardeners.</p>
+                        <div class="card-meta">
+                            <span class="care-level moderate">Moderate</span>
+                            <span class="price">৳ 1,200</span>
+                        </div>
+                        <a href="#" class="btn-card">Add to Cart</a>
+                    </div>
+                </div>
+
+                <div class="card" data-category="outdoor sunny easy">
+                    <div class="card-img-top">
+                        <img src="Images/Plants/aloevera.jpg" alt="Aloe Vera">
+                        <span class="card-tag">Outdoor</span>
+                    </div>
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Aloe Vera</h5>
+                        <p class="card-text">A hardy succulent with thick, fleshy leaves, aloe vera is famous for the soothing, skin-healing gel tucked inside its spiked fronds.</p>
+                        <div class="card-meta">
+                            <span class="care-level easy">Easy Care</span>
+                            <span class="price">৳ 600</span>
+                        </div>
+                        <a href="#" class="btn-card">Add to Cart</a>
+                    </div>
+                </div>
+
+                <div class="card" data-category="indoor pet-safe sunny beginner petsafe">
+                    <div class="card-img-top">
+                        <img src="Images/Plants/marigold.jpg" alt="Marigold">
+                        <span class="card-tag">Pet Safe</span>
+                    </div>
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Marigold</h5>
+                        <p class="card-text">Sporting vibrant orange and yellow flowers, marigolds are cheerful, sun-loving annuals that pull double duty by naturally repelling garden pests.</p>
+                        <div class="card-meta">
+                            <span class="care-level beginner">Beginner</span>
+                            <span class="price">৳ 380</span>
+                        </div>
+                        <a href="#" class="btn-card">Add to Cart</a>
+                    </div>
+                </div>
+
+                <div class="card" data-category="indoor pet-safe sunny beginner petsafe">
+                    <div class="card-img-top">
+                        <img src="Images/Plants/basil.jpg" alt="Basil">
+                        <span class="card-tag">Indoor</span>
+                    </div>
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Basil</h5>
+                        <p class="card-text">A fragrant culinary herb with glossy green leaves, basil is a kitchen garden staple that thrives in warm, sunny spots and rewards with endless harvests.</p>
+                        <div class="card-meta">
+                            <span class="care-level beginner">Beginner</span>
+                            <span class="price">৳ 250</span>
+                        </div>
+                        <a href="#" class="btn-card">Add to Cart</a>
+                    </div>
+                </div>
+
+                <div class="card" data-category="outdoor sunny easy">
+                    <div class="card-img-top">
+                        <img src="Images/Plants/bouainvilleaplant.jpg" alt="Bougainvillea">
+                        <span class="card-tag">Outdoor</span>
+                    </div>
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Bougainvillea</h5>
+                        <p class="card-text">A vibrant, sun-loving climber famous for its brilliant paper-like bracts in shades of magenta, orange, and purple that bloom almost year-round.</p>
+                        <div class="card-meta">
+                            <span class="care-level easy">Easy Care</span>
+                            <span class="price">৳ 550</span>
+                        </div>
+                        <a href="#" class="btn-card">Add to Cart</a>
+                    </div>
+                </div>
+
+                <div class="card" data-category="indoor lowlight easy">
+                    <div class="card-img-top">
+                        <img src="Images/Plants/castironplant.jpg" alt="Cast Iron Plant">
+                        <span class="card-tag">Low Light</span>
+                    </div>
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Cast Iron Plant</h5>
+                        <p class="card-text">True to its name, this nearly indestructible plant tolerates low light, drought, and neglect — making it one of the toughest houseplants around.</p>
+                        <div class="card-meta">
+                            <span class="care-level easy">Easy Care</span>
+                            <span class="price">৳ 480</span>
+                        </div>
+                        <a href="#" class="btn-card">Add to Cart</a>
+                    </div>
+                </div>
+
+                <div class="card" data-category="indoor lowlight easy">
+                    <div class="card-img-top">
+                        <img src="Images/Plants/dracaena.jpg" alt="Dracaena">
+                        <span class="card-tag">Statement</span>
+                    </div>
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Dracaena</h5>
+                        <p class="card-text">An elegant, architectural houseplant with striking sword-like leaves edged in green, yellow, or red — perfect for adding height and drama indoors.</p>
+                        <div class="card-meta">
+                            <span class="care-level easy">Easy Care</span>
+                            <span class="price">৳ 750</span>
+                        </div>
+                        <a href="#" class="btn-card">Add to Cart</a>
+                    </div>
+                </div>
+
+                <div class="card" data-category="indoor pet-safe lowlight moderate petsafe">
+                    <div class="card-img-top">
+                        <img src="Images/Plants/fern.jpg" alt="Fern">
+                        <span class="card-tag">Pet Safe</span>
+                    </div>
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Fern</h5>
+                        <p class="card-text">With its delicate, feathery fronds, the fern brings a lush, woodland feel to any room and thrives in humid, shaded spots like bathrooms.</p>
+                        <div class="card-meta">
+                            <span class="care-level moderate">Moderate</span>
+                            <span class="price">৳ 420</span>
+                        </div>
+                        <a href="#" class="btn-card">Add to Cart</a>
+                    </div>
+                </div>
+
+                <div class="card" data-category="outdoor sunny moderate">
+                    <div class="card-img-top">
+                        <img src="Images/Plants/hibiscus.jpg" alt="Hibiscus">
+                        <span class="card-tag">Outdoor</span>
+                    </div>
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Hibiscus</h5>
+                        <p class="card-text">Celebrated for its large, trumpet-shaped blooms in vivid reds, pinks, and yellows, hibiscus is a tropical showstopper that flowers all summer long.</p>
+                        <div class="card-meta">
+                            <span class="care-level moderate">Moderate</span>
+                            <span class="price">৳ 380</span>
+                        </div>
+                        <a href="#" class="btn-card">Add to Cart</a>
+                    </div>
+                </div>
+
+                <div class="card" data-category="outdoor sunny moderate">
+                    <div class="card-img-top">
+                        <img src="Images/Plants/ixora.jpg" alt="Ixora">
+                        <span class="card-tag">Outdoor</span>
+                    </div>
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Ixora</h5>
+                        <p class="card-text">A compact, tropical shrub that produces dense clusters of bright red, orange, or pink flowers — a favourite for hedges and garden borders.</p>
+                        <div class="card-meta">
+                            <span class="care-level moderate">Moderate</span>
+                            <span class="price">৳ 350</span>
+                        </div>
+                        <a href="#" class="btn-card">Add to Cart</a>
+                    </div>
+                </div>
+
+                <div class="card" data-category="succulent sunny easy">
+                    <div class="card-img-top">
+                        <img src="Images/Plants/jadeplant.jpg" alt="Jade Plant">
+                        <span class="card-tag">Succulent</span>
+                    </div>
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Jade Plant</h5>
+                        <p class="card-text">A classic succulent with thick, oval-shaped leaves that resemble jade stones — believed to bring good luck and prosperity to any home.</p>
+                        <div class="card-meta">
+                            <span class="care-level easy">Easy Care</span>
+                            <span class="price">৳ 520</span>
+                        </div>
+                        <a href="#" class="btn-card">Add to Cart</a>
+                    </div>
+                </div>
+
+                <div class="card" data-category="outdoor sunny moderate">
+                    <div class="card-img-top">
+                        <img src="Images/Plants/jasmine.jpg" alt="Jasmine">
+                        <span class="card-tag">Outdoor</span>
+                    </div>
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Jasmine</h5>
+                        <p class="card-text">Enchantingly fragrant white flowers that perfume the evening air — jasmine is a beloved climbing vine for trellises, fences, and garden gates.</p>
+                        <div class="card-meta">
+                            <span class="care-level moderate">Moderate</span>
+                            <span class="price">৳ 400</span>
+                        </div>
+                        <a href="#" class="btn-card">Add to Cart</a>
+                    </div>
+                </div>
+
+                <div class="card" data-category="indoor lowlight beginner">
+                    <div class="card-img-top">
+                        <img src="Images/Plants/moneyplant.jpg" alt="Money Plant">
+                        <span class="card-tag">Trailing</span>
+                    </div>
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Money Plant</h5>
+                        <p class="card-text">A hardy, fast-growing vine with heart-shaped leaves that trails beautifully from shelves or climbs a moss pole — considered a symbol of good fortune.</p>
+                        <div class="card-meta">
+                            <span class="care-level beginner">Beginner</span>
+                            <span class="price">৳ 320</span>
+                        </div>
+                        <a href="#" class="btn-card">Add to Cart</a>
+                    </div>
+                </div>
+
+                <div class="card" data-category="indoor pet-safe lowlight beginner petsafe">
+                    <div class="card-img-top">
+                        <img src="Images/Plants/pothos.jpg" alt="Pothos">
+                        <span class="card-tag">Trailing</span>
+                    </div>
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Pothos</h5>
+                        <p class="card-text">One of the easiest houseplants to grow, with cascading vines of green and golden variegated leaves that thrive in almost any condition.</p>
+                        <div class="card-meta">
+                            <span class="care-level beginner">Beginner</span>
+                            <span class="price">৳ 280</span>
+                        </div>
+                        <a href="#" class="btn-card">Add to Cart</a>
+                    </div>
+                </div>
+
+                <div class="card" data-category="indoor pet-safe lowlight beginner petsafe">
+                    <div class="card-img-top">
+                        <img src="Images/Plants/spiderplant.jpg" alt="Spider Plant">
+                        <span class="card-tag">Pet Safe</span>
+                    </div>
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Spider Plant</h5>
+                        <p class="card-text">An adaptable, non-toxic houseplant with arching green-and-white striped leaves that produces baby spiderettes — perfect for sharing with friends.</p>
+                        <div class="card-meta">
+                            <span class="care-level beginner">Beginner</span>
+                            <span class="price">৳ 300</span>
+                        </div>
+                        <a href="#" class="btn-card">Add to Cart</a>
+                    </div>
+                </div>
+
+                <div class="card" data-category="outdoor sunny beginner">
+                    <div class="card-img-top">
+                        <img src="Images/Plants/sunflower.jpg" alt="Sunflower">
+                        <span class="card-tag">Outdoor</span>
+                    </div>
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Sunflower</h5>
+                        <p class="card-text">Tall, cheerful, and iconic — sunflowers turn their heads to follow the sun and produce bright yellow blooms that bring warmth to any garden.</p>
+                        <div class="card-meta">
+                            <span class="care-level beginner">Beginner</span>
+                            <span class="price">৳ 200</span>
+                        </div>
+                        <a href="#" class="btn-card">Add to Cart</a>
+                    </div>
+                </div>
+
+             </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+        <div class="footer-top">
+            <div class="footer-col brand">
+                <div class="footer-logo">🌿 Plant Match Maker</div>
+                <p>We connect people with plants that fit their life. Based in Dhaka, shipping all over Bangladesh.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact Us</h4>
+                <ul>
+                    <li>📞 +880 1777-345745</li>
+                    <li>✉️ hello@plantmm.com</li>
+                    <li>📍 Dhaka, Bangladesh</li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Follow Us</h4>
+                <ul>
+                    <li><a href="#">Facebook</a></li>
+                    <li><a href="#">Instagram</a></li>
+                    <li><a href="#">Pinterest</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&#169; 2025 Plant Match Maker. All Rights Reserved. Developed by Bohuvuj</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
